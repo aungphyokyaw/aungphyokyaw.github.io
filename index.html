@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Aung Phyo Kyaw — Software Engineer</title>
+  <meta name="description" content="Full-stack software engineer based in Akita, Japan. Selected projects in catalog management, internal audits and call transcription.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+  <header>
+    <div class="wrap">
+      <a class="mark" href="#top" aria-label="Aung Phyo Kyaw">
+        <svg viewBox="0 0 23 7" aria-hidden="true">
+          <path fill-rule="evenodd" d="M0 7V1H1V0H5V1H6V7H4V5H2V7ZM2 1.5V3.5H4V1.5ZM7 7V0H12V1H13V4H12V5H9V7ZM9 1.5V3.5H11V1.5ZM14 7V0H16V2.5H17V1H18V0H20V2H19V3H18V4H19V5H20V7H18V6H17V4.5H16V7Z"/>
+          <path fill="#90afff" d="M21 5H23V7H21Z"/>
+        </svg>
+      </a>
+      <nav>
+        <a href="#work"><span lang="en">Projects</span><span lang="ja">開発実績</span></a>
+        <a href="#about"><span lang="en">About</span><span lang="ja">自己紹介</span></a>
+        <a href="#contact"><span lang="en">Contact</span><span lang="ja">連絡先</span></a>
+        <div class="languages">
+          <button data-language="en" aria-label="English" title="English" aria-pressed="true">
+            <svg viewBox="0 0 60 40" aria-hidden="true">
+              <rect width="60" height="40" fill="#012169"/>
+              <path d="M0 0L60 40M60 0L0 40" stroke="white" stroke-width="8"/>
+              <path d="M0 0L30 20V23.2L0 3.2ZM60 40L30 20V16.8L60 36.8ZM60 0L30 20V16.8L55.2 0ZM0 40L30 20V23.2L4.8 40Z" fill="#c8102e"/>
+              <path d="M30 0V40M0 20H60" stroke="white" stroke-width="13"/>
+              <path d="M30 0V40M0 20H60" stroke="#c8102e" stroke-width="8"/>
+            </svg>
+          </button>
+          <button data-language="ja" aria-label="日本語" title="日本語" aria-pressed="false">
+            <svg viewBox="0 0 60 40" aria-hidden="true">
+              <rect width="60" height="40" fill="white"/>
+              <circle cx="30" cy="20" r="12" fill="#bc002d"/>
+            </svg>
+          </button>
+        </div>
+      </nav>
+    </div>
+  </header>
+  <div class="night">
+    <canvas class="terrain" aria-hidden="true"></canvas>
+    <section class="hero wrap">
+      <h1><span lang="en">Aung Phyo Kyaw</span><span lang="ja">アウンピョーチョー</span></h1>
+      <div class="role"><span lang="en">Full-stack engineer</span><span lang="ja">フルスタックエンジニア</span></div>
+      <p><span lang="en">I build web applications at One Terrace, from Laravel APIs to the React interfaces people use every day.</span><span lang="ja">One Terraceで、LaravelのAPIからReactの画面まで、業務で使うWebアプリを開発しています。</span></p>
+      <div class="links">
+        <a class="solid" href="#work"><span lang="en">View projects</span><span lang="ja">開発実績を見る</span></a>
+        <a href="https://github.com/aungphyokyaw">
+            <svg viewBox="0 0 24 24" aria-hidden="true" class="github"><path d="M12 .7a11.5 11.5 0 0 0-3.64 22.41c.57.11.79-.24.79-.55v-2.14c-3.2.69-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.04-.71.08-.7.08-.7 1.16.08 1.76 1.19 1.76 1.19 1.03 1.76 2.69 1.25 3.35.96.1-.75.4-1.25.73-1.54-2.55-.29-5.23-1.28-5.23-5.69 0-1.26.45-2.29 1.18-3.09-.12-.29-.51-1.46.11-3.04 0 0 .96-.31 3.17 1.18a10.9 10.9 0 0 1 5.76 0c2.2-1.49 3.16-1.18 3.16-1.18.63 1.58.23 2.75.12 3.04.73.8 1.18 1.83 1.18 3.09 0 4.42-2.7 5.4-5.26 5.68.42.36.78 1.06.78 2.14v3.14c0 .31.21.67.79.55A11.5 11.5 0 0 0 12 .7Z"/></svg>
+            GitHub
+          </a>
+      </div>
+    </section>
+    <div class="location wrap"><span class="place">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.7"/></svg><span lang="en">Akita, Japan</span><span lang="ja">秋田県</span></span><time></time></div>
+  </div>
+  <main class="wrap">
+    <section id="work">
+      <h2><span lang="en">Selected projects</span><span lang="ja">主な開発実績</span></h2>
+      <div class="gallery">
+        <article>
+          <div class="preview catalog" aria-hidden="true"><div class="sheet">
+                <div class="sheet-top"><i></i> Product catalog</div>
+                <div class="row"><span>Product</span><span>SKU</span><span>Price</span></div>
+                <div class="row"><span>Desk lamp</span><span>LT-08</span><span>¥4,800</span></div>
+                <div class="row"><span>Side table</span><span>TB-12</span><span>¥9,500</span></div>
+                <div class="row"><span>Oak chair</span><span>CH-31</span><span>¥8,200</span></div>
+              </div></div>
+          <div class="caption">
+            <h3><button aria-haspopup="dialog" data-project="catalog"><span lang="en">Catalog management</span><span lang="ja">カタログ管理</span></button></h3>
+            <p><span lang="en">Search and export prices from PDF catalogs.</span><span lang="ja">PDFカタログから価格を抽出して検索・出力。</span></p>
+            <span class="try"><span lang="en">Try a sample export</span><span lang="ja">出力デモを見る</span></span>
+          </div>
+        </article>
+        <article>
+          <div class="preview audit" aria-hidden="true"><div class="sheet">
+                <div class="sheet-top"><i></i> Audit overview</div>
+                <div class="chart">
+                  <div class="ring"><strong>75%</strong></div>
+                  <div class="legend"><span>Reviewed</span><span>Pending</span></div>
+                </div>
+              </div></div>
+          <div class="caption">
+            <h3><button aria-haspopup="dialog" data-project="audit"><span lang="en">Internal audit platform</span><span lang="ja">内部監査システム</span></button></h3>
+            <p><span lang="en">Track evidence and findings across teams.</span><span lang="ja">部門ごとに監査の証拠資料と指摘事項を管理。</span></p>
+            <span class="try"><span lang="en">Try the checklist</span><span lang="ja">チェックリストを試す</span></span>
+          </div>
+        </article>
+        <article>
+          <div class="preview call" aria-hidden="true"><div class="sheet">
+                <div class="sheet-top"><i></i> Call transcript</div>
+                <div class="wave"></div>
+                <div class="timestamp">00:00 <span></span> 00:12</div>
+              </div></div>
+          <div class="caption">
+            <h3><button aria-haspopup="dialog" data-project="call"><span lang="en">Call transcription</span><span lang="ja">通話の文字起こし</span></button></h3>
+            <p><span lang="en">Follow incoming calls as text in real time.</span><span lang="ja">通話の内容をリアルタイムでテキストに変換。</span></p>
+            <span class="try"><span lang="en">Try the transcript demo</span><span lang="ja">通話デモを見る</span></span>
+          </div>
+        </article>
+      </div>
+    </section>
+    <section id="about">
+      <div class="profile">
+        <img src="aung-phyo-kyaw.jpg" alt="Aung Phyo Kyaw" width="90" height="90">
+        <h2><span lang="en">About me</span><span lang="ja">自己紹介</span></h2>
+        <p><span lang="en">I’m a software engineer based in Akita, Japan. I’ve worked on web applications in Myanmar and Japan since 2020.</span><span lang="ja">秋田県在住のソフトウェアエンジニアです。2020年からミャンマーと日本でWebアプリの開発に携わっています。</span></p>
+        <p><span lang="en">Alongside feature development, I work on database design, automated tests and CI/CD for our team’s releases.</span><span lang="ja">機能開発のほか、データベースの設計やテストの自動化、CI/CDの導入にも取り組んでいます。</span></p>
+      </div>
+      <div id="experience">
+        <h2><span lang="en">Experience</span><span lang="ja">職歴</span></h2>
+        <ul>
+        <li><b>One Terrace</b><span lang="en">Software Engineer</span><span lang="ja">ソフトウェアエンジニア</span><small lang="en">Nov 2023 – Present</small><small lang="ja">2023年11月 – 現在</small></li>
+        <li><b>Bliss-Stock</b><span lang="en">System Engineer</span><span lang="ja">システムエンジニア</span><small lang="en">Jun 2022 – Oct 2023</small><small lang="ja">2022年6月 – 2023年10月</small></li>
+        <li><b>Asia Zeus</b><span lang="en">Web Developer</span><span lang="ja">Web開発者</span><small lang="en">Jun 2020 – Oct 2020</small><small lang="ja">2020年6月 – 2020年10月</small></li>
+      </ul>
+      </div>
+    </section>
+  </main>
+  <footer id="contact">
+    <div class="wrap">
+      <div class="links"><a href="mailto:ovalspd@gmail.com"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4.5" width="20" height="15" rx="2.5"/><path d="m3 6 9 7 9-7"/></svg>ovalspd@gmail.com</a><a href="https://github.com/aungphyokyaw">
+            <svg viewBox="0 0 24 24" aria-hidden="true" class="github"><path d="M12 .7a11.5 11.5 0 0 0-3.64 22.41c.57.11.79-.24.79-.55v-2.14c-3.2.69-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.04-.71.08-.7.08-.7 1.16.08 1.76 1.19 1.76 1.19 1.03 1.76 2.69 1.25 3.35.96.1-.75.4-1.25.73-1.54-2.55-.29-5.23-1.28-5.23-5.69 0-1.26.45-2.29 1.18-3.09-.12-.29-.51-1.46.11-3.04 0 0 .96-.31 3.17 1.18a10.9 10.9 0 0 1 5.76 0c2.2-1.49 3.16-1.18 3.16-1.18.63 1.58.23 2.75.12 3.04.73.8 1.18 1.83 1.18 3.09 0 4.42-2.7 5.4-5.26 5.68.42.36.78 1.06.78 2.14v3.14c0 .31.21.67.79.55A11.5 11.5 0 0 0 12 .7Z"/></svg>
+            GitHub
+          </a></div>
+    </div>
+  </footer>
+
+    <dialog id="catalog" aria-labelledby="catalog-title">
+      <form method="dialog"><button class="close" aria-label="Close">×</button></form>
+      <div class="preview catalog" ><div class="sheet">
+                <div class="sheet-top"><i></i> Product catalog</div>
+                <div class="row"><span>Product</span><span>SKU</span><span>Price</span></div>
+                <div class="row"><span>Desk lamp</span><span>LT-08</span><span>¥4,800</span></div>
+                <div class="row"><span>Side table</span><span>TB-12</span><span>¥9,500</span></div>
+                <div class="row"><span>Oak chair</span><span>CH-31</span><span>¥8,200</span></div>
+              </div></div>
+      <div class="project">
+        <h2 id="catalog-title"><span lang="en">Catalog management</span><span lang="ja">カタログ管理</span></h2>
+        <div class="description">
+          <p lang="en">The application uses OCR to read prices from supplier catalogs. I added background jobs for large exports and a progress indicator so users could follow each job while it ran.</p>
+          <p lang="ja">OCRで仕入先のカタログから価格を読み取るシステムです。大量のデータをバックグラウンドで出力する処理と、画面上で進捗を確認できる機能を実装しました。</p>
+          <small>Laravel · React · MySQL · Redis</small>
+        </div>
+        <div class="demo">
+          <h3><span lang="en">Interactive example · Sample data</span><span lang="ja">操作デモ・サンプルデータ</span></h3>
+          <a class="solid" href="sample.csv" download><span lang="en">Export sample CSV</span><span lang="ja">サンプルCSVを出力</span></a>
+        </div>
+      </div>
+    </dialog>
+    <dialog id="audit" aria-labelledby="audit-title">
+      <form method="dialog"><button class="close" aria-label="Close">×</button></form>
+      <div class="preview audit" ><div class="sheet">
+                <div class="sheet-top"><i></i> Audit overview</div>
+                <div class="chart">
+                  <div class="ring"><strong>75%</strong></div>
+                  <div class="legend"><span>Reviewed</span><span>Pending</span></div>
+                </div>
+              </div></div>
+      <div class="project">
+        <h2 id="audit-title"><span lang="en">Internal audit platform</span><span lang="ja">内部監査システム</span></h2>
+        <div class="description">
+          <p lang="en">I worked on a platform where auditors and participating teams use separate portals. I integrated Stripe subscriptions and added AI assistance for auditors through a typed API.</p>
+          <p lang="ja">監査担当者と監査を受ける部門がそれぞれ専用の画面を使うシステムです。Stripeによる継続課金と、型を定義したAPIを通じてAIが監査を支援する機能を実装しました。</p>
+          <small>Laravel · Next.js · TypeScript · Stripe</small>
+        </div>
+        <div class="demo">
+          <h3><span lang="en">Interactive example · Sample data</span><span lang="ja">操作デモ・サンプルデータ</span></h3>
+          <label><input type="checkbox" id="review"><span lang="en">Mark final document as reviewed</span><span lang="ja">最後の資料を確認済みにする</span></label>
+        </div>
+      </div>
+    </dialog>
+    <dialog id="call" aria-labelledby="call-title">
+      <form method="dialog"><button class="close" aria-label="Close">×</button></form>
+      <div class="preview call" ><div class="sheet">
+                <div class="sheet-top"><i></i> Call transcript</div>
+                <div class="wave"></div>
+                <div class="timestamp">00:00 <span></span> 00:12</div>
+              </div></div>
+      <div class="project">
+        <h2 id="call-title"><span lang="en">Call transcription</span><span lang="ja">通話の文字起こし</span></h2>
+        <div class="description">
+          <p lang="en">I helped migrate the backend for a system that transcribes incoming calls. It sends transcripts to Firebase in real time and stores a backup in MySQL.</p>
+          <p lang="ja">着信通話を文字に変換するシステムのバックエンド移行を担当しました。文字起こしの結果をリアルタイムでFirebaseに送り、MySQLにもバックアップを保存する仕組みです。</p>
+          <small>Python · Laravel · React · Firebase · MySQL</small>
+        </div>
+        <div class="demo">
+          <h3><span lang="en">Interactive example · Sample data</span><span lang="ja">操作デモ・サンプルデータ</span></h3>
+          <p class="transcript" aria-live="polite"></p><button class="solid" id="play"><span lang="en">Play text simulation</span><span lang="ja">文字起こしのデモを再生</span></button>
+        </div>
+      </div>
+    </dialog>
+  <script src="terrain.js"></script>
+  <script src="site.js"></script>
+</body>
+</html>
